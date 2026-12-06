@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BestChoice Iron & Steel Company supplies quality iron rods, cement, marine boards, POP cement, granite, sand and other construction materials in Nigeria.">
+<title>BestChoice Iron & Steel Company | Quality Building Materials</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #d5a642;
+  --black: #101113;
+  --dark: #191b1e;
+  --steel: #777d83;
+  --white: #ffffff;
+  --light: #f4f4f2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.topbar {
+  background: #08090a;
+  color: #ddd;
+  padding: 10px 0;
+  font-size: 12px;
+}
+
+.topbar .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.topbar strong { color: var(--gold); }
+
+header {
+  background: var(--black);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #343434;
+}
+
+.nav {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  font-weight: 900;
+  font-size: 20px;
+  padding: 8px;
+}
+
+.logo h2 {
+  font-size: 17px;
+  line-height: 1.2;
+  letter-spacing: .5px;
+}
+
+.logo small {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.nav-cta {
+  background: var(--gold);
+  color: #111;
+  padding: 12px 17px;
+  font-weight: 800;
+  font-size: 11px;
+}
+
+.hero {
+  min-height: 640px;
+  background:
+    linear-gradient(90deg, rgba(8,9,10,.94), rgba(8,9,10,.67), rgba(8,9,10,.2)),
+    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=2000&q=90') center/cover;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-content { max-width: 760px; padding: 85px 0; }
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 76px);
+  line-height: 1.08;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.hero h1 span { color: var(--gold); }
+
+.hero p {
+  max-width: 600px;
+  color: #ddd;
+  margin: 24px 0 30px;
+  font-size: 15px;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 24px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  transition: .3s;
+}
+
+.btn-gold { background: var(--gold); color: #111; }
+.btn-outline { border: 1px solid white; color: white; }
+.btn:hover { transform: translateY(-3px); opacity: .88; }
+
+.stats {
+  background: var(--gold);
+  padding: 26px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 20px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.stats span {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+section { padding: 85px 0; }
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading small {
+  color: #ad812b;
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.section-heading h2 {
+  font-size: clamp(27px, 4vw, 42px);
+  font-weight: 900;
+  margin-top: 8px;
+  text-transform: uppercase;
+}
+
+.section-heading p {
+  color: #777;
+  max-width: 600px;
+  margin: 12px auto 0;
+  font-size: 13px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.about-image {
+  min-height: 430px;
+  background: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85') center/cover;
+  position: relative;
+}
+
+.about-image:after {
+  content: "QUALITY • TRUST • EXCELLENCE";
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: var(--gold);
+  color: #111;
+  padding: 12px 17px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.about-text small {
+  color: #ad812b;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.about-text h2 {
+  font-size: 35px;
+  line-height: 1.2;
+  margin: 12px 0 20px;
+  font-weight: 900;
+}
+
+.about-text p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.ceo {
+  border-left: 4px solid var(--gold);
+  padding: 10px 18px;
+  margin-top: 24px;
+  background: #f6f4ee;
+}
+
+.ceo strong { display: block; font-size: 15px; }
+.ceo span { color: #777; font-size: 12px; }
+
+.products { background: var(--light); }
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.product {
+  background: white;
+  box-shadow: 0 5px 25px rgba(0,0,0,.06);
+  overflow: hidden;
+  transition: .3s;
+}
+
+.product:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 35px rgba(0,0,0,.12);
+}
+
+.product img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info { padding: 22px; }
+
+.product-info h3 {
+  font-size: 17px;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.product-info p {
+  font-size: 12px;
+  color: #777;
+  min-height: 40px;
+  margin-bottom: 16px;
+}
+
+.product-info a {
+  color: #9a711f;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.quality {
+  background: var(--black);
+  color: white;
+}
+
+.quality-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.quality-item {
+  border: 1px solid #343434;
+  padding: 30px;
+}
+
+.quality-item .number {
+  color: var(--gold);
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.quality-item h3 { margin: 10px 0; font-size: 17px; }
+.quality-item p { color: #aaa; font-size: 12px; }
+
+.banner {
+  background:
+    linear-gradient(rgba(9,10,11,.88),rgba(9,10,11,.88)),
+    url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85') center/cover;
+  color: white;
+  text-align: center;
+}
+
+.banner h2 {
+  font-size: clamp(27px, 4vw, 45px);
+  font-weight: 900;
+  max-width: 850px;
+  margin: auto;
+  line-height: 1.2;
+}
+
+.banner p {
+  color: #ccc;
+  margin: 20px auto 25px;
+  font-size: 14px;
+}
+
+.contact { background: white; }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+}
+
+.contact-details {
+  background: var(--black);
+  color: white;
+  padding: 35px;
+}
+
+.contact-details h3 {
+  color: var(--gold);
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.contact-item { margin-bottom: 24px; }
+.contact-item small {
+  display: block;
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+.contact-item strong { font-size: 14px; }
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #ddd;
+  font: inherit;
+  font-size: 13px;
+  background: #fafafa;
+}
+
+.contact-form textarea { min-height: 130px; resize: vertical; }
+
+.contact-form button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+footer {
+  background: #08090a;
+  color: #aaa;
+  padding: 35px 0;
+  text-align: center;
+  font-size: 11px;
+}
+
+footer strong { color: var(--gold); }
+
+.whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 200;
+  background: #20c766;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 40px;
+  font-size: 12px;
+  font-weight: 900;
+  box-shadow: 0 5px 20px #0004;
+}
+
+@media(max-width: 800px) {
+  .nav { flex-wrap: wrap; padding: 15px 0; }
+  .nav-links { order: 3; width: 100%; justify-content: center; flex-wrap: wrap; gap: 15px; }
+  .nav-cta { font-size: 10px; }
+  .hero { min-height: 570px; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .quality-grid { grid-template-columns: 1fr; }
+}
+
+@media(max-width: 520px) {
+  .topbar .container { justify-content: center; text-align: center; }
+  .logo h2 { font-size: 14px; }
+  .nav-links { font-size: 10px; }
+  .hero { min-height: 540px; }
+  .product-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr; }
+  section { padding: 60px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>BUILDING MATERIALS SUPPLIER | NIGERIA</span>
+    <span><strong>CALL US:</strong> 08034277611</span>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="logo">
+      <div class="logo-icon">BC</div>
+      <div>
+        <h2>BESTCHOICE</h2>
+        <small>IRON & STEEL COMPANY</small>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#products">PRODUCTS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <a class="nav-cta" href="tel:08034277611">GET A QUOTE</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">YOUR TRUSTED BUILDING MATERIALS PARTNER</div>
+      <h1>BUILD STRONG.<br><span>BUILD WITH</span><br>BESTCHOICE.</h1>
+      <p>
+        From foundation to finishing, we supply quality iron and steel
+        products and essential building materials to keep your projects
+        moving. Reliable supply. Competitive prices. Trusted service.
+      </p>
+      <div class="actions">
+        <a href="#products" class="btn btn-gold">EXPLORE OUR PRODUCTS</a>
+        <a href="https://wa.me/2348034277611" class="btn btn-outline">CHAT WITH US</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="container stats-grid">
+    <div><strong>QUALITY</strong><span>Materials you can trust</span></div>
+    <div><strong>RELIABILITY</strong><span>Supply you can count on</span></div>
+    <div><strong>VALUE</strong><span>Competitive pricing</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-image"></div>
+    <div class="about-text">
+      <small>WHO WE ARE</small>
+      <h2>BUILDING THE FUTURE, ONE PROJECT AT A TIME.</h2>
+      <p>
+        BestChoice Iron & Steel Company is a building materials supplier
+        committed to providing quality construction materials for
+        residential, commercial and industrial projects.
+      </p>
+      <p>
+        Whether you are building from the ground up or handling a major
+        construction project, we are ready to help you source the materials
+        you need with dependable service.
+      </p>
+      <div class="ceo">
+        <strong>OLADIMEJI FATAI</strong>
+        <span>Chief Executive Officer (CEO)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-heading">
+      <small>OUR PRODUCT RANGE</small>
+      <h2>QUALITY BUILDING MATERIALS</h2>
+      <p>Everything you need for your construction project, sourced with quality and value in mind.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product">
+        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(2).jpg" alt="Steel reinforcement bars">
+        <div class="product-info">
+          <h3>Iron Rods</h3>
+          <p>Reinforcement steel bars for strong and durable concrete structures.</p>
+          <a href="https://wa.me/2348034277611?text=Hello%20BestChoice,%20I%20want%20to%20enquire%20about%20iron%20rods.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(4).jpg" alt="Marine plywood boards">
+        <div class="product-info">
+          <h3>Marine Boards</h3>
+          <p>Boards for formwork, carpentry and a wide range of construction uses.</p>
+          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20marine%20boards.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(6).jpg" alt="Construction cement">
+        <div class="product-info">
+          <h3>Cement & POP Cement</h3>
+          <p>Essential cement products for structural and finishing applications.</p>
+          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20cement.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="product">
+       <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(8).jpg" alt="Steel quarter rods">
+        <div class="product-info">
+          <h3>Quarter Rods</h3>
+          <p>Steel materials for fabrication and construction applications.</p>
+          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20quarter%20rods.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(3).jpg" alt="Steel mesh wire">
+        <div class="product-info">
+          <h3>Mesh Wire</h3>
+          <p>Reinforcement mesh for concrete slabs and other building works.</p>
+          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20mesh%20wire.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(10).jpg" alt="Binding wire">
+        <div class="product-info">
+          <h3>Binding Wire</h3>
+          <p>Reliable binding materials for reinforcement and construction work.</p>
+          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20binding%20wire.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="product">
+       <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(7).jpg" alt="Construction granite">
+        <div class="product-info">
+          <h3>Granite</h3>
+          <p>Construction aggregates for concrete production and site works.</p>
+          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20granite.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(11).jpg" alt="Building sand">
+        <div class="product-info">
+          <h3>Sharp Sand & Building Sand</h3>
+          <p>Sand supplies for block work, plastering and concrete applications.</p>
+          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20sand.">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="quality">
+  <div class="container">
+    <div class="section-heading">
+      <small>THE BESTCHOICE PROMISE</small>
+      <h2 style="color:white">WHY CHOOSE US?</h2>
+      <p style="color:#aaa">We understand what your construction project demands.</p>
+    </div>
+
+    <div class="quality-grid">
+      <div class="quality-item">
+        <div class="number">01</div>
+        <h3>Quality Materials</h3>
+        <p>We focus on supplying dependable materials for your building needs.</p>
+      </div>
+      <div class="quality-item">
+        <div class="number">02</div>
+        <h3>Competitive Prices</h3>
+        <p>Value-driven pricing for individuals, contractors and bulk purchasers.</p>
+      </div>
+      <div class="quality-item">
+        <div class="number">03</div>
+        <h3>Reliable Supply</h3>
+        <p>We are committed to helping your project progress without unnecessary delays.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="banner">
+  <div class="container">
+    <div class="eyebrow">YOUR PROJECT DESERVES THE BEST</div>
+    <h2>FROM FOUNDATION TO FINISHING, WE'VE GOT YOUR MATERIALS COVERED.</h2>
+    <p>Contact BestChoice Iron & Steel Company for enquiries and bulk orders.</p>
+    <a href="https://wa.me/2348034277611" class="btn btn-gold">GET YOUR QUOTE TODAY</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <small>LET'S BUILD TOGETHER</small>
+      <h2>CONTACT BESTCHOICE</h2>
+      <p>Speak with us today about your building materials requirements.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-details">
+        <h3>GET IN TOUCH</h3>
+
+        <div class="contact-item">
+          <small>COMPANY</small>
+          <strong>BestChoice Iron & Steel Company</strong>
+        </div>
+
+        <div class="contact-item">
+          <small>CHIEF EXECUTIVE OFFICER</small>
+          <strong>Oladimeji Fatai</strong>
+        </div>
+
+        <div class="contact-item">
+          <small>PHONE NUMBER</small>
+          <strong>08034277611</strong>
+        </div>
+
+        <div class="contact-item">
+          <small>BUSINESS ADDRESS</small>
+          <strong>KLM 16, Lekki-Epe Expressway, Lagos, Nigeria</strong>
+        </div>
+
+        <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=KLM+16+Lekki+Epe+Expressway+Lagos+Nigeria">FIND OUR LOCATION</a>
+      </div>
+
+      <form class="contact-form" id="quoteForm">
+        <input type="text" id="name" placeholder="Your full name" required>
+        <input type="tel" id="phone" placeholder="Your phone number" required>
+        <select id="product" required>
+          <option value="">Select a product</option>
+          <option>Iron Rods</option>
+          <option>Marine Boards</option>
+          <option>Cement / POP Cement</option>
+          <option>Quarter Rods</option>
+          <option>Mesh Wire</option>
+          <option>Binding Wire</option>
+          <option>Granite</option>
+          <option>Sand</option>
+          <option>Other Building Materials</option>
+        </select>
+        <textarea id="message" placeholder="Tell us what you need, including quantity and delivery location"></textarea>
+        <button type="submit" class="btn btn-gold">SEND ENQUIRY VIA WHATSAPP</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>BESTCHOICE IRON & STEEL COMPANY</strong></p>
+    <p>Quality Materials. Strong Foundations. Better Buildings.</p>
+    <p style="margin-top:12px">© <span id="year"></span> BestChoice Iron & Steel Company. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2348034277611" target="_blank" rel="noopener">WHATSAPP US</a>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("quoteForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const product = document.getElementById("product").value;
+  const message = document.getElementById("message").value.trim();
+
+  const text = `Hello BestChoice Iron & Steel Company!
+
+My name is ${name}.
+My phone number is ${phone}.
+Product required: ${product}.
+Additional details: ${message}
+
+Please send me a quotation. Thank you.`;
+
+  window.open(
+    "https://wa.me/2348034277611?text=" + encodeURIComponent(text),
+    "_blank"
+  );
+});
+</script>
+
+</body>
+</html>
