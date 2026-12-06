@@ -842,8 +842,9 @@ a.contact-row:hover .contact-go { transform: translateX(4px); color: var(--gold)
 .hero-side {
   position: absolute; right: calc(var(--gutter) * .55); top: 50%; z-index: 0; pointer-events: none;
   writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg);
-  font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .32em; text-transform: uppercase; color: rgba(255,255,255,.42);
+  font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .32em; text-transform: uppercase; color: rgba(255,255,255,.42); white-space: nowrap;
 }
+@media (max-height: 820px) { .hero-side { display: none; } }
 
 /* ---------- Leader link (about) ---------- */
 .leader {
