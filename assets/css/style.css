@@ -856,7 +856,7 @@ a.contact-row:hover .contact-go { transform: translateX(4px); color: var(--gold)
   transition: border-color .3s, box-shadow .45s var(--ease-out), transform .45s var(--ease-out);
 }
 .leader:hover { border-color: rgba(156,113,32,.5); box-shadow: 0 24px 44px -26px rgba(11,12,14,.4); transform: translateY(-2px); }
-.leader-photo { width: 58px; height: 58px; flex: none; border-radius: 50%; object-fit: cover; object-position: 50% 12%; box-shadow: 0 0 0 3px var(--white), 0 0 0 4px rgba(156,113,32,.55); }
+.leader-photo { width: 58px; height: 58px; flex: none; border-radius: 50%; object-fit: cover; object-position: 50% 50%; box-shadow: 0 0 0 3px var(--white), 0 0 0 4px rgba(156,113,32,.55); }
 .leader .leader-go { display: inline-flex; align-items: center; gap: 6px; margin-left: 10px; font-size: 13px; font-weight: 600; color: var(--gold-lo); }
 .leader-go svg { width: 16px; height: 16px; transition: transform .35s var(--ease); }
 .leader:hover .leader-go svg { transform: translateX(4px); }
