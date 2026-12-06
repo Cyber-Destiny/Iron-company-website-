@@ -148,6 +148,11 @@
 <section class="hero" id="top">
   <div class="hero-media">
     <img src="assets/img/hero.jpg" alt="Bundles of steel reinforcement rods stacked in a building materials yard at sunset, with cranes and a Lagos skyline behind" width="1280" height="720" fetchpriority="high">
+    <!-- Looping background video. Loads after the page, never on Save-Data, slow connections or reduced motion; the photo above stays as the fallback. -->
+    <video class="hero-video" data-hero-video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+      <source data-src="assets/video/hero.webm" type='video/webm; codecs="vp9"'>
+      <source data-src="assets/video/hero.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-grid" aria-hidden="true"><span></span><span></span><span></span><span></span></div>

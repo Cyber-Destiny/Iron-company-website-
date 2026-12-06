@@ -661,6 +661,29 @@
     return { w, h };
   };
 
+  /* ---------- Hero: background video ---------- */
+  // Loads after the page is ready. Skipped for reduced motion, Save-Data and 2G, where the photo stays.
+  const heroVideo = $('[data-hero-video]');
+  const conn = navigator.connection || {};
+  const lowData = conn.saveData === true || /(^|-)2g$/.test(conn.effectiveType || '');
+  if (heroVideo && !reduceMotion && !lowData) {
+    const startVideo = () => {
+      heroVideo.muted = true;
+      heroVideo.querySelectorAll('source[data-src]').forEach((src) => { src.src = src.dataset.src; src.removeAttribute('data-src'); });
+      heroVideo.addEventListener('playing', () => heroVideo.classList.add('is-playing'), { once: true });
+      heroVideo.load();
+      let visible = true;
+      const sync = () => {
+        if (visible && !document.hidden) { const pr = heroVideo.play(); if (pr) pr.catch(() => {}); }
+        else heroVideo.pause();
+      };
+      new IntersectionObserver((entries) => { visible = entries[0].isIntersecting; sync(); }).observe(heroVideo.closest('.hero') || heroVideo);
+      document.addEventListener('visibilitychange', sync);
+    };
+    if (body.classList.contains('is-ready')) startVideo();
+    else document.addEventListener('site:ready', startVideo, { once: true });
+  }
+
   /* ---------- Hero: forge embers ---------- */
   const sparkCanvas = $('[data-sparks]');
   if (sparkCanvas && !reduceMotion) {
