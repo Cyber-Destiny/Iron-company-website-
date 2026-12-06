@@ -2,780 +2,927 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="BestChoice Iron & Steel Company supplies quality iron rods, cement, marine boards, POP cement, granite, sand and other construction materials in Nigeria.">
-<title>BestChoice Iron & Steel Company | Quality Building Materials</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>BestChoice Iron &amp; Steel Company | Iron Rods, Cement &amp; Building Materials in Lagos</title>
+<meta name="description" content="BestChoice Iron & Steel Company supplies iron rods, cement, POP cement, marine boards, mesh wire, binding wire, granite and sand in Lagos, Nigeria. Retail and bulk orders. Get a quote on WhatsApp.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<!-- Social sharing preview (WhatsApp, Facebook, X). Replace with the full https:// address once the domain is live. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="BestChoice Iron & Steel Company | Build strong. Build with BestChoice.">
+<meta property="og:description" content="Iron rods, cement, marine boards, granite, sand and more. Retail and bulk supply from Lekki-Epe, Lagos.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero.jpg">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/css/style.css">
 
-<style>
-:root {
-  --gold: #d5a642;
-  --black: #101113;
-  --dark: #191b1e;
-  --steel: #777d83;
-  --white: #ffffff;
-  --light: #f4f4f2;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HardwareStore",
+  "name": "BestChoice Iron & Steel Company",
+  "description": "Supplier of iron rods, cement, POP cement, marine boards, quarter rods, mesh wire, binding wire, granite and sand.",
+  "telephone": "+2348034277611",
+  "image": "assets/img/hero.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "KLM 16, Lekki-Epe Expressway",
+    "addressLocality": "Lagos",
+    "addressCountry": "NG"
+  },
+  "areaServed": "Lagos, Nigeria"
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: 'Montserrat', sans-serif;
-  color: var(--black);
-  background: var(--white);
-  line-height: 1.6;
-}
-
-a { text-decoration: none; color: inherit; }
-
-.container {
-  width: min(1160px, 90%);
-  margin: auto;
-}
-
-.topbar {
-  background: #08090a;
-  color: #ddd;
-  padding: 10px 0;
-  font-size: 12px;
-}
-
-.topbar .container {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.topbar strong { color: var(--gold); }
-
-header {
-  background: var(--black);
-  color: white;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  border-bottom: 1px solid #343434;
-}
-
-.nav {
-  min-height: 82px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.logo-icon {
-  border: 2px solid var(--gold);
-  color: var(--gold);
-  font-weight: 900;
-  font-size: 20px;
-  padding: 8px;
-}
-
-.logo h2 {
-  font-size: 17px;
-  line-height: 1.2;
-  letter-spacing: .5px;
-}
-
-.logo small {
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-
-.nav-links {
-  display: flex;
-  gap: 25px;
-  align-items: center;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.nav-links a:hover { color: var(--gold); }
-
-.nav-cta {
-  background: var(--gold);
-  color: #111;
-  padding: 12px 17px;
-  font-weight: 800;
-  font-size: 11px;
-}
-
-.hero {
-  min-height: 640px;
-  background:
-    linear-gradient(90deg, rgba(8,9,10,.94), rgba(8,9,10,.67), rgba(8,9,10,.2)),
-    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=2000&q=90') center/cover;
-  display: flex;
-  align-items: center;
-  color: white;
-}
-
-.hero-content { max-width: 760px; padding: 85px 0; }
-
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 12px;
-  font-weight: 800;
-  margin-bottom: 20px;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 6vw, 76px);
-  line-height: 1.08;
-  font-weight: 900;
-  text-transform: uppercase;
-}
-
-.hero h1 span { color: var(--gold); }
-
-.hero p {
-  max-width: 600px;
-  color: #ddd;
-  margin: 24px 0 30px;
-  font-size: 15px;
-}
-
-.actions {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-
-.btn {
-  display: inline-block;
-  padding: 15px 24px;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: .5px;
-  transition: .3s;
-}
-
-.btn-gold { background: var(--gold); color: #111; }
-.btn-outline { border: 1px solid white; color: white; }
-.btn:hover { transform: translateY(-3px); opacity: .88; }
-
-.stats {
-  background: var(--gold);
-  padding: 26px 0;
-}
-
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  text-align: center;
-  gap: 20px;
-}
-
-.stats strong {
-  display: block;
-  font-size: 20px;
-  font-weight: 900;
-}
-
-.stats span {
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-section { padding: 85px 0; }
-
-.section-heading {
-  text-align: center;
-  margin-bottom: 45px;
-}
-
-.section-heading small {
-  color: #ad812b;
-  font-weight: 800;
-  letter-spacing: 3px;
-  font-size: 11px;
-}
-
-.section-heading h2 {
-  font-size: clamp(27px, 4vw, 42px);
-  font-weight: 900;
-  margin-top: 8px;
-  text-transform: uppercase;
-}
-
-.section-heading p {
-  color: #777;
-  max-width: 600px;
-  margin: 12px auto 0;
-  font-size: 13px;
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 55px;
-}
-
-.about-image {
-  min-height: 430px;
-  background: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85') center/cover;
-  position: relative;
-}
-
-.about-image:after {
-  content: "QUALITY • TRUST • EXCELLENCE";
-  position: absolute;
-  bottom: 20px;
-  left: 20px;
-  background: var(--gold);
-  color: #111;
-  padding: 12px 17px;
-  font-size: 10px;
-  font-weight: 900;
-  letter-spacing: 2px;
-}
-
-.about-text small {
-  color: #ad812b;
-  font-weight: 800;
-  letter-spacing: 3px;
-}
-
-.about-text h2 {
-  font-size: 35px;
-  line-height: 1.2;
-  margin: 12px 0 20px;
-  font-weight: 900;
-}
-
-.about-text p {
-  color: #666;
-  font-size: 14px;
-  margin-bottom: 15px;
-}
-
-.ceo {
-  border-left: 4px solid var(--gold);
-  padding: 10px 18px;
-  margin-top: 24px;
-  background: #f6f4ee;
-}
-
-.ceo strong { display: block; font-size: 15px; }
-.ceo span { color: #777; font-size: 12px; }
-
-.products { background: var(--light); }
-
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.product {
-  background: white;
-  box-shadow: 0 5px 25px rgba(0,0,0,.06);
-  overflow: hidden;
-  transition: .3s;
-}
-
-.product:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 12px 35px rgba(0,0,0,.12);
-}
-
-.product img {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-  display: block;
-}
-
-.product-info { padding: 22px; }
-
-.product-info h3 {
-  font-size: 17px;
-  font-weight: 900;
-  margin-bottom: 8px;
-}
-
-.product-info p {
-  font-size: 12px;
-  color: #777;
-  min-height: 40px;
-  margin-bottom: 16px;
-}
-
-.product-info a {
-  color: #9a711f;
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.quality {
-  background: var(--black);
-  color: white;
-}
-
-.quality-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-}
-
-.quality-item {
-  border: 1px solid #343434;
-  padding: 30px;
-}
-
-.quality-item .number {
-  color: var(--gold);
-  font-size: 30px;
-  font-weight: 900;
-}
-
-.quality-item h3 { margin: 10px 0; font-size: 17px; }
-.quality-item p { color: #aaa; font-size: 12px; }
-
-.banner {
-  background:
-    linear-gradient(rgba(9,10,11,.88),rgba(9,10,11,.88)),
-    url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85') center/cover;
-  color: white;
-  text-align: center;
-}
-
-.banner h2 {
-  font-size: clamp(27px, 4vw, 45px);
-  font-weight: 900;
-  max-width: 850px;
-  margin: auto;
-  line-height: 1.2;
-}
-
-.banner p {
-  color: #ccc;
-  margin: 20px auto 25px;
-  font-size: 14px;
-}
-
-.contact { background: white; }
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 45px;
-}
-
-.contact-details {
-  background: var(--black);
-  color: white;
-  padding: 35px;
-}
-
-.contact-details h3 {
-  color: var(--gold);
-  font-size: 24px;
-  margin-bottom: 25px;
-}
-
-.contact-item { margin-bottom: 24px; }
-.contact-item small {
-  display: block;
-  color: var(--gold);
-  font-weight: 800;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-.contact-item strong { font-size: 14px; }
-
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.contact-form input,
-.contact-form textarea,
-.contact-form select {
-  width: 100%;
-  padding: 16px;
-  border: 1px solid #ddd;
-  font: inherit;
-  font-size: 13px;
-  background: #fafafa;
-}
-
-.contact-form textarea { min-height: 130px; resize: vertical; }
-
-.contact-form button {
-  border: 0;
-  cursor: pointer;
-  font-family: inherit;
-}
-
-footer {
-  background: #08090a;
-  color: #aaa;
-  padding: 35px 0;
-  text-align: center;
-  font-size: 11px;
-}
-
-footer strong { color: var(--gold); }
-
-.whatsapp {
-  position: fixed;
-  right: 22px;
-  bottom: 22px;
-  z-index: 200;
-  background: #20c766;
-  color: white;
-  padding: 15px 20px;
-  border-radius: 40px;
-  font-size: 12px;
-  font-weight: 900;
-  box-shadow: 0 5px 20px #0004;
-}
-
-@media(max-width: 800px) {
-  .nav { flex-wrap: wrap; padding: 15px 0; }
-  .nav-links { order: 3; width: 100%; justify-content: center; flex-wrap: wrap; gap: 15px; }
-  .nav-cta { font-size: 10px; }
-  .hero { min-height: 570px; }
-  .about-grid, .contact-grid { grid-template-columns: 1fr; }
-  .product-grid { grid-template-columns: repeat(2, 1fr); }
-  .quality-grid { grid-template-columns: 1fr; }
-}
-
-@media(max-width: 520px) {
-  .topbar .container { justify-content: center; text-align: center; }
-  .logo h2 { font-size: 14px; }
-  .nav-links { font-size: 10px; }
-  .hero { min-height: 540px; }
-  .product-grid { grid-template-columns: 1fr; }
-  .stats-grid { grid-template-columns: 1fr; }
-  section { padding: 60px 0; }
-}
-</style>
+</script>
 </head>
 
-<body>
+<body class="is-loading">
 
-<div class="topbar">
-  <div class="container">
-    <span>BUILDING MATERIALS SUPPLIER | NIGERIA</span>
-    <span><strong>CALL US:</strong> 08034277611</span>
+<!-- ============ ICON SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 3.5h3.2l1.6 4.2-2.1 1.3a11.5 11.5 0 0 0 7.3 7.3l1.3-2.1 4.2 1.6V19a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.7 2 2 0 0 1 5 3.5Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m8.8 12 2.2 2.2 4.4-4.4"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1l8 8a1.4 1.4 0 0 1 0 2l-6.1 6.1a1.4 1.4 0 0 1-2 0l-9-9Z"/><circle cx="8.3" cy="8.3" r="1.6" fill="currentColor"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3.2v2.8h-7z"/><circle cx="6.5" cy="17" r="1.8" fill="var(--icon-bg, #fff)" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="17" r="1.8" fill="var(--icon-bg, #fff)" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="m12 3 9 4.8-9 4.8-9-4.8L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="m3 12 9 4.8 9-4.8M3 16.2 12 21l9-4.8"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M4 20.5c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></symbol>
+  <symbol id="i-beam" viewBox="0 0 48 48"><path fill="currentColor" d="M10 10h28v6.5H27.25v15H38V38H10v-6.5h10.75v-15H10z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M8.5 6.5h7M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5v3M8.5 18h.01M12 18h.01"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M9 4V3h6v1M8.5 10h7M8.5 13.5h7M8.5 17h4"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <svg class="preloader-mark" viewBox="0 0 48 48">
+      <path d="M10 10h28v6.5H27.25v15H38V38H10v-6.5h10.75v-15H10z"/>
+    </svg>
+    <div class="preloader-word"><span>BESTCHOICE</span></div>
+    <div class="preloader-bar"><span></span></div>
   </div>
 </div>
 
-<header>
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
   <div class="container nav">
-    <a href="#" class="logo">
-      <div class="logo-icon">BC</div>
-      <div>
-        <h2>BESTCHOICE</h2>
-        <small>IRON & STEEL COMPANY</small>
-      </div>
+    <a href="#top" class="brand" aria-label="BestChoice Iron and Steel Company, back to top">
+      <span class="brand-mark"><svg viewBox="0 0 48 48"><use href="#i-beam"/></svg></span>
+      <span class="brand-text">
+        <strong>BESTCHOICE</strong>
+        <small>Iron &amp; Steel Company</small>
+      </span>
     </a>
 
-    <nav class="nav-links">
-      <a href="#home">HOME</a>
-      <a href="#about">ABOUT</a>
-      <a href="#products">PRODUCTS</a>
-      <a href="#contact">CONTACT</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#estimator">Estimator</a>
+      <a href="#process">How it works</a>
+      <a href="#contact">Contact</a>
     </nav>
 
-    <a class="nav-cta" href="tel:08034277611">GET A QUOTE</a>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+2348034277611">
+        <svg><use href="#i-phone"/></svg>
+        <span>0803 427 7611</span>
+      </a>
+      <button class="nav-quote" type="button" data-open-quote aria-label="Open your quote">
+        <svg><use href="#i-clipboard"/></svg>
+        <span class="nav-quote-label">Quote</span>
+        <span class="quote-count" data-quote-count>0</span>
+      </button>
+      <a class="btn btn-gold btn-sm magnetic" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20would%20like%20a%20quotation." target="_blank" rel="noopener">Get a quote</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main>
-<section class="hero" id="home">
-  <div class="container">
-    <div class="hero-content">
-      <div class="eyebrow">YOUR TRUSTED BUILDING MATERIALS PARTNER</div>
-      <h1>BUILD STRONG.<br><span>BUILD WITH</span><br>BESTCHOICE.</h1>
-      <p>
-        From foundation to finishing, we supply quality iron and steel
-        products and essential building materials to keep your projects
-        moving. Reliable supply. Competitive prices. Trusted service.
-      </p>
-      <div class="actions">
-        <a href="#products" class="btn btn-gold">EXPLORE OUR PRODUCTS</a>
-        <a href="https://wa.me/2348034277611" class="btn btn-outline">CHAT WITH US</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="stats">
-  <div class="container stats-grid">
-    <div><strong>QUALITY</strong><span>Materials you can trust</span></div>
-    <div><strong>RELIABILITY</strong><span>Supply you can count on</span></div>
-    <div><strong>VALUE</strong><span>Competitive pricing</span></div>
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav class="mobile-menu-links" aria-label="Mobile">
+    <a href="#about"><i>01</i>About</a>
+    <a href="#products"><i>02</i>Products</a>
+    <a href="#estimator"><i>03</i>Estimator</a>
+    <a href="#process"><i>04</i>How it works</a>
+    <a href="#faq"><i>05</i>FAQ</a>
+    <a href="#contact"><i>06</i>Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-gold" href="https://wa.me/2348034277611" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg>WhatsApp us</a>
+    <a class="btn btn-ghost" href="tel:+2348034277611"><svg><use href="#i-phone"/></svg>0803 427 7611</a>
+    <p>KLM 16, Lekki-Epe Expressway, Lagos</p>
   </div>
 </div>
 
-<section id="about">
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="assets/img/hero.jpg" alt="Bundles of steel reinforcement rods stacked in a building materials yard at sunset, with cranes and a Lagos skyline behind" width="1280" height="720" fetchpriority="high">
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+  <div class="container hero-inner">
+    <p class="hero-kicker" data-hero-anim style="--d:0">
+      <span class="live-dot" aria-hidden="true"></span>
+      Building materials<span class="hide-sm"> supplier</span> &middot; Lekki-Epe, Lagos
+    </p>
+
+    <h1 class="hero-title">
+      <span class="line"><span data-hero-anim style="--d:1">Build strong.</span></span>
+      <span class="line"><span data-hero-anim style="--d:2" class="gold">Build with</span></span>
+      <span class="line"><span data-hero-anim style="--d:3">BestChoice.</span></span>
+    </h1>
+
+    <p class="hero-lead" data-hero-anim style="--d:4">
+      Iron rods, cement, boards, aggregates and every essential in between.
+      One dependable supplier from your first foundation pour to the final finish,
+      at prices that keep your project on budget.
+    </p>
+
+    <div class="hero-ctas" data-hero-anim style="--d:5">
+      <a class="btn btn-gold btn-lg magnetic" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20would%20like%20a%20quotation." target="_blank" rel="noopener">
+        <svg><use href="#i-whatsapp"/></svg>
+        Get a quote on WhatsApp
+      </a>
+      <a class="btn btn-ghost btn-lg" href="#products">
+        Explore products
+        <svg><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="container hero-foot" data-hero-anim style="--d:6">
+    <ul class="hero-facts">
+      <li><strong><span data-count="8" data-pad="2">08</span></strong><span>Core product lines</span></li>
+      <li><strong>Retail + Bulk</strong><span>Orders of any size</span></li>
+      <li><strong>Foundation &rarr; Finish</strong><span>One supplier, every stage</span></li>
+    </ul>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+      <svg class="scroll-cue-ring" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="cuePath" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <text><textPath href="#cuePath" textLength="236" lengthAdjust="spacing">SCROLL TO EXPLORE &bull; SCROLL TO EXPLORE &bull;</textPath></text>
+      </svg>
+      <svg class="scroll-cue-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Iron Rods</span><svg><use href="#i-beam"/></svg>
+    <span>Marine Boards</span><svg><use href="#i-beam"/></svg>
+    <span>Cement</span><svg><use href="#i-beam"/></svg>
+    <span>POP Cement</span><svg><use href="#i-beam"/></svg>
+    <span>Quarter Rods</span><svg><use href="#i-beam"/></svg>
+    <span>Mesh Wire</span><svg><use href="#i-beam"/></svg>
+    <span>Binding Wire</span><svg><use href="#i-beam"/></svg>
+    <span>Granite</span><svg><use href="#i-beam"/></svg>
+    <span>Sharp Sand</span><svg><use href="#i-beam"/></svg>
+    <span>Building Sand</span><svg><use href="#i-beam"/></svg>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="about">
   <div class="container about-grid">
-    <div class="about-image"></div>
-    <div class="about-text">
-      <small>WHO WE ARE</small>
-      <h2>BUILDING THE FUTURE, ONE PROJECT AT A TIME.</h2>
-      <p>
-        BestChoice Iron & Steel Company is a building materials supplier
-        committed to providing quality construction materials for
-        residential, commercial and industrial projects.
+    <div class="about-copy">
+      <p class="eyebrow" data-reveal><span>01</span> Who we are</p>
+      <h2 class="display" data-reveal>Building the future, one project at a time.</h2>
+
+      <p class="statement" data-scroll-words>
+        BestChoice Iron &amp; Steel Company supplies quality construction materials
+        for residential, commercial and industrial projects. Whether you are building
+        from the ground up or running a major site, we help you source what you need,
+        with service you can depend on.
       </p>
-      <p>
-        Whether you are building from the ground up or handling a major
-        construction project, we are ready to help you source the materials
-        you need with dependable service.
-      </p>
-      <div class="ceo">
-        <strong>OLADIMEJI FATAI</strong>
-        <span>Chief Executive Officer (CEO)</span>
+
+      <ul class="pillars">
+        <li data-reveal style="--d:0">
+          <span class="pillar-icon"><svg><use href="#i-shield"/></svg></span>
+          <div><h3>Quality</h3><p>Materials you can trust in your structure.</p></div>
+        </li>
+        <li data-reveal style="--d:1">
+          <span class="pillar-icon"><svg><use href="#i-truck"/></svg></span>
+          <div><h3>Reliability</h3><p>Supply you can count on, project after project.</p></div>
+        </li>
+        <li data-reveal style="--d:2">
+          <span class="pillar-icon"><svg><use href="#i-tag"/></svg></span>
+          <div><h3>Value</h3><p>Competitive pricing for every order size.</p></div>
+        </li>
+      </ul>
+
+      <div class="leader" data-reveal>
+        <span class="leader-mono" aria-hidden="true">OF</span>
+        <div>
+          <small>Led by</small>
+          <strong>Oladimeji Fatai</strong>
+          <span>Chief Executive Officer</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-visual">
+      <figure class="about-img about-img-a" data-reveal="clip">
+        <img src="assets/img/yard.jpg" alt="Warehouse with stacked cement bags and bundles of steel rods" loading="lazy" data-parallax="0.08">
+      </figure>
+      <figure class="about-img about-img-b" data-reveal="clip" style="--d:2">
+        <img src="assets/img/hands.jpg" alt="Gloved hands tying steel reinforcement bars with binding wire" loading="lazy">
+      </figure>
+      <div class="badge-spin" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <defs><path id="badgePath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#badgePath" textLength="286" lengthAdjust="spacing">QUALITY &bull; TRUST &bull; EXCELLENCE &bull;</textPath></text>
+        </svg>
+        <svg class="badge-core" viewBox="0 0 48 48"><use href="#i-beam"/></svg>
       </div>
     </div>
   </div>
 </section>
 
-<section class="products" id="products">
+<!-- ============ PRODUCTS ============ -->
+<section class="products section" id="products">
   <div class="container">
-    <div class="section-heading">
-      <small>OUR PRODUCT RANGE</small>
-      <h2>QUALITY BUILDING MATERIALS</h2>
-      <p>Everything you need for your construction project, sourced with quality and value in mind.</p>
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal><span>02</span> The range</p>
+        <h2 class="display" data-reveal>Quality building materials.</h2>
+      </div>
+      <div class="section-head-side" data-reveal>
+        <p>Everything your project needs, sourced with quality and value in mind. Add items to your quote and send the full list in one message.</p>
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All <i>8</i></button>
+          <button class="chip" type="button" data-filter="steel" aria-pressed="false">Steel <i>4</i></button>
+          <button class="chip" type="button" data-filter="cement" aria-pressed="false">Cement <i>1</i></button>
+          <button class="chip" type="button" data-filter="aggregates" aria-pressed="false">Aggregates <i>2</i></button>
+          <button class="chip" type="button" data-filter="boards" aria-pressed="false">Boards <i>1</i></button>
+        </div>
+      </div>
     </div>
 
     <div class="product-grid">
 
-      <article class="product">
-        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(2).jpg" alt="Steel reinforcement bars">
-        <div class="product-info">
+      <article class="product-card" data-cat="steel" data-reveal style="--d:0">
+        <div class="pc-media">
+          <img src="assets/img/p-iron-rods.jpg" alt="Bundle of ribbed steel reinforcement bars" loading="lazy" width="960" height="720">
+          <span class="pc-index">01</span>
+          <span class="pc-tag">Steel</span>
+        </div>
+        <div class="pc-body">
           <h3>Iron Rods</h3>
-          <p>Reinforcement steel bars for strong and durable concrete structures.</p>
-          <a href="https://wa.me/2348034277611?text=Hello%20BestChoice,%20I%20want%20to%20enquire%20about%20iron%20rods.">REQUEST A QUOTE →</a>
+          <p>Reinforcement steel bars for strong, durable concrete structures.</p>
+          <ul class="pc-uses"><li>Columns</li><li>Beams</li><li>Slabs</li><li>Foundations</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Iron Rods"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20iron%20rods." target="_blank" rel="noopener" aria-label="Ask about iron rods on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
         </div>
       </article>
 
-      <article class="product">
-        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(4).jpg" alt="Marine plywood boards">
-        <div class="product-info">
+      <article class="product-card" data-cat="cement" data-reveal style="--d:1">
+        <div class="pc-media">
+          <img src="assets/img/p-cement.jpg" alt="Stack of cement and POP cement bags" loading="lazy" width="960" height="720">
+          <span class="pc-index">02</span>
+          <span class="pc-tag">Cement</span>
+        </div>
+        <div class="pc-body">
+          <h3>Cement &amp; POP Cement</h3>
+          <p>Essential cement products for structural work and fine finishing.</p>
+          <ul class="pc-uses"><li>Concrete</li><li>Blockwork</li><li>Plastering</li><li>POP ceilings</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Cement &amp; POP Cement"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20cement." target="_blank" rel="noopener" aria-label="Ask about cement on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-cat="boards" data-reveal style="--d:2">
+        <div class="pc-media">
+          <img src="assets/img/p-marine-boards.jpg" alt="Stack of marine plywood boards" loading="lazy" width="960" height="720">
+          <span class="pc-index">03</span>
+          <span class="pc-tag">Boards</span>
+        </div>
+        <div class="pc-body">
           <h3>Marine Boards</h3>
-          <p>Boards for formwork, carpentry and a wide range of construction uses.</p>
-          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20marine%20boards.">REQUEST A QUOTE →</a>
+          <p>Tough boards for formwork, carpentry and a wide range of site uses.</p>
+          <ul class="pc-uses"><li>Formwork</li><li>Roofing</li><li>Carpentry</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Marine Boards"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20marine%20boards." target="_blank" rel="noopener" aria-label="Ask about marine boards on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
         </div>
       </article>
 
-      <article class="product">
-        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(6).jpg" alt="Construction cement">
-        <div class="product-info">
-          <h3>Cement & POP Cement</h3>
-          <p>Essential cement products for structural and finishing applications.</p>
-          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20cement.">REQUEST A QUOTE →</a>
+      <article class="product-card" data-cat="steel" data-reveal style="--d:3">
+        <div class="pc-media">
+          <img src="assets/img/p-quarter-rods.jpg" alt="Bundle of thin smooth steel quarter rods" loading="lazy" width="960" height="720">
+          <span class="pc-index">04</span>
+          <span class="pc-tag">Steel</span>
         </div>
-      </article>
-
-      <article class="product">
-       <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(8).jpg" alt="Steel quarter rods">
-        <div class="product-info">
+        <div class="pc-body">
           <h3>Quarter Rods</h3>
-          <p>Steel materials for fabrication and construction applications.</p>
-          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20quarter%20rods.">REQUEST A QUOTE →</a>
+          <p>Light steel rods for stirrups, fabrication and general construction.</p>
+          <ul class="pc-uses"><li>Stirrups</li><li>Fabrication</li><li>Light reinforcement</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Quarter Rods"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20quarter%20rods." target="_blank" rel="noopener" aria-label="Ask about quarter rods on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
         </div>
       </article>
 
-      <article class="product">
-        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(3).jpg" alt="Steel mesh wire">
-        <div class="product-info">
+      <article class="product-card" data-cat="steel" data-reveal style="--d:0">
+        <div class="pc-media">
+          <img src="assets/img/p-mesh-wire.jpg" alt="Sheets of welded steel reinforcement mesh" loading="lazy" width="960" height="720">
+          <span class="pc-index">05</span>
+          <span class="pc-tag">Steel</span>
+        </div>
+        <div class="pc-body">
           <h3>Mesh Wire</h3>
-          <p>Reinforcement mesh for concrete slabs and other building works.</p>
-          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20mesh%20wire.">REQUEST A QUOTE →</a>
+          <p>Welded reinforcement mesh for concrete slabs and floor works.</p>
+          <ul class="pc-uses"><li>Slabs</li><li>Floors</li><li>Walkways</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Mesh Wire"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20mesh%20wire." target="_blank" rel="noopener" aria-label="Ask about mesh wire on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
         </div>
       </article>
 
-      <article class="product">
-        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(10).jpg" alt="Binding wire">
-        <div class="product-info">
+      <article class="product-card" data-cat="steel" data-reveal style="--d:1">
+        <div class="pc-media">
+          <img src="assets/img/p-binding-wire.jpg" alt="Coils of black binding wire" loading="lazy" width="960" height="720">
+          <span class="pc-index">06</span>
+          <span class="pc-tag">Steel</span>
+        </div>
+        <div class="pc-body">
           <h3>Binding Wire</h3>
-          <p>Reliable binding materials for reinforcement and construction work.</p>
-          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20binding%20wire.">REQUEST A QUOTE →</a>
+          <p>Reliable tying wire for rebar cages and reinforcement work.</p>
+          <ul class="pc-uses"><li>Rebar tying</li><li>Cages</li><li>Site work</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Binding Wire"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20binding%20wire." target="_blank" rel="noopener" aria-label="Ask about binding wire on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
         </div>
       </article>
 
-      <article class="product">
-       <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(7).jpg" alt="Construction granite">
-        <div class="product-info">
+      <article class="product-card" data-cat="aggregates" data-reveal style="--d:2">
+        <div class="pc-media">
+          <img src="assets/img/p-granite.jpg" alt="Heap of crushed granite chippings" loading="lazy" width="960" height="720">
+          <span class="pc-index">07</span>
+          <span class="pc-tag">Aggregates</span>
+        </div>
+        <div class="pc-body">
           <h3>Granite</h3>
-          <p>Construction aggregates for concrete production and site works.</p>
-          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20granite.">REQUEST A QUOTE →</a>
+          <p>Crushed stone aggregate for concrete production and site works.</p>
+          <ul class="pc-uses"><li>Concrete</li><li>Foundations</li><li>Driveways</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Granite"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20granite." target="_blank" rel="noopener" aria-label="Ask about granite on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
         </div>
       </article>
 
-      <article class="product">
-        <img src="https://6b1482c6241adcfca9b8a781.imgix.net/sandbox/images%20(11).jpg" alt="Building sand">
-        <div class="product-info">
-          <h3>Sharp Sand & Building Sand</h3>
-          <p>Sand supplies for block work, plastering and concrete applications.</p>
-          <a href="https://wa.me/2348034277611?text=Hello,%20I%20want%20to%20enquire%20about%20sand.">REQUEST A QUOTE →</a>
+      <article class="product-card" data-cat="aggregates" data-reveal style="--d:3">
+        <div class="pc-media">
+          <img src="assets/img/p-sand.jpg" alt="Heap of sharp sand with a shovel" loading="lazy" width="960" height="720">
+          <span class="pc-index">08</span>
+          <span class="pc-tag">Aggregates</span>
+        </div>
+        <div class="pc-body">
+          <h3>Sharp Sand &amp; Building Sand</h3>
+          <p>Clean sand for blockwork, plastering and concrete mixes.</p>
+          <ul class="pc-uses"><li>Blockwork</li><li>Plastering</li><li>Concrete</li></ul>
+          <div class="pc-actions">
+            <button class="pc-add" type="button" data-add="Sharp Sand &amp; Building Sand"><svg><use href="#i-plus"/></svg><span>Add to quote</span></button>
+            <a class="pc-wa" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20want%20to%20enquire%20about%20sand." target="_blank" rel="noopener" aria-label="Ask about sand on WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+          </div>
         </div>
       </article>
 
+    </div>
+
+    <div class="products-note" data-reveal>
+      <p><strong>Need something not listed?</strong> We help source other building materials too. Just ask.</p>
+      <a class="link-arrow" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20am%20looking%20for%20a%20material%20that%20is%20not%20listed%20on%20your%20website." target="_blank" rel="noopener">Ask on WhatsApp <svg><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
 
-<section class="quality">
-  <div class="container">
-    <div class="section-heading">
-      <small>THE BESTCHOICE PROMISE</small>
-      <h2 style="color:white">WHY CHOOSE US?</h2>
-      <p style="color:#aaa">We understand what your construction project demands.</p>
+<!-- ============ ESTIMATOR ============ -->
+<section class="estimator section section-dark" id="estimator">
+  <div class="container estimator-grid">
+    <div class="estimator-intro">
+      <p class="eyebrow" data-reveal><span>03</span> Material estimator</p>
+      <h2 class="display" data-reveal>Know what you need before you call.</h2>
+      <p class="lead" data-reveal>Get a quick planning figure for iron rods or concrete materials, then add it straight to your quote. Built for homeowners, site engineers and contractors.</p>
+      <ul class="estimator-points" data-reveal>
+        <li><svg><use href="#i-check"/></svg>Rod weights by diameter, using the standard D&sup2;/162 formula</li>
+        <li><svg><use href="#i-check"/></svg>Cement bags, sand and granite for any slab or footing</li>
+        <li><svg><use href="#i-check"/></svg>One tap to add the results to your quote</li>
+      </ul>
     </div>
 
-    <div class="quality-grid">
-      <div class="quality-item">
-        <div class="number">01</div>
-        <h3>Quality Materials</h3>
-        <p>We focus on supplying dependable materials for your building needs.</p>
+    <div class="calc" data-reveal>
+      <div class="calc-tabs" role="tablist" aria-label="Estimator type">
+        <button type="button" role="tab" class="is-active" aria-selected="true" aria-controls="calcRods" id="tabRods">Iron rods</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="calcConcrete" id="tabConcrete">Concrete</button>
+        <span class="calc-tabs-ink" aria-hidden="true"></span>
       </div>
-      <div class="quality-item">
-        <div class="number">02</div>
-        <h3>Competitive Prices</h3>
+
+      <!-- Rods -->
+      <div class="calc-panel" id="calcRods" role="tabpanel" aria-labelledby="tabRods">
+        <fieldset class="field">
+          <legend>Rod diameter</legend>
+          <div class="seg seg-wrap" data-rod-sizes>
+            <button type="button" data-size="8">8mm</button>
+            <button type="button" data-size="10">10mm</button>
+            <button type="button" data-size="12" class="is-active">12mm</button>
+            <button type="button" data-size="16">16mm</button>
+            <button type="button" data-size="20">20mm</button>
+            <button type="button" data-size="25">25mm</button>
+            <button type="button" data-size="32">32mm</button>
+          </div>
+        </fieldset>
+
+        <div class="field-row">
+          <fieldset class="field">
+            <legend>I know the</legend>
+            <div class="seg" data-rod-mode>
+              <button type="button" data-mode="lengths" class="is-active">Number of lengths</button>
+              <button type="button" data-mode="tonnes">Tonnage</button>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="field-row two">
+          <label class="field">
+            <span class="field-label" data-rod-qty-label>Number of lengths</span>
+            <input type="number" inputmode="decimal" min="0" step="1" value="100" data-rod-qty>
+          </label>
+          <label class="field">
+            <span class="field-label">Length per rod (m)</span>
+            <input type="number" inputmode="decimal" min="1" step="0.5" value="12" data-rod-length>
+          </label>
+        </div>
+
+        <div class="calc-results">
+          <div class="result result-main">
+            <small data-rod-main-label>Total weight</small>
+            <strong data-rod-main>0</strong>
+          </div>
+          <div class="result"><small>Weight per metre</small><strong data-rod-kgm>0</strong></div>
+          <div class="result"><small>Weight per length</small><strong data-rod-kgl>0</strong></div>
+          <div class="result"><small>Lengths per tonne</small><strong data-rod-lpt>0</strong></div>
+        </div>
+        <button class="btn btn-gold btn-block" type="button" data-rod-add><svg><use href="#i-plus"/></svg>Add to my quote</button>
+      </div>
+
+      <!-- Concrete -->
+      <div class="calc-panel" id="calcConcrete" role="tabpanel" aria-labelledby="tabConcrete" hidden>
+        <div class="field-row three">
+          <label class="field">
+            <span class="field-label">Length (m)</span>
+            <input type="number" inputmode="decimal" min="0" step="0.1" value="10" data-con-l>
+          </label>
+          <label class="field">
+            <span class="field-label">Width (m)</span>
+            <input type="number" inputmode="decimal" min="0" step="0.1" value="4" data-con-w>
+          </label>
+          <label class="field">
+            <span class="field-label">Thickness (mm)</span>
+            <input type="number" inputmode="decimal" min="0" step="5" value="150" data-con-t>
+          </label>
+        </div>
+        <div class="field-row two">
+          <label class="field">
+            <span class="field-label">Mix ratio</span>
+            <select data-con-mix>
+              <option value="1:2:4" selected>1:2:4 (slabs, beams, columns)</option>
+              <option value="1:1.5:3">1:1.5:3 (higher strength)</option>
+              <option value="1:3:6">1:3:6 (blinding, mass concrete)</option>
+            </select>
+          </label>
+          <label class="field field-check">
+            <input type="checkbox" checked data-con-waste>
+            <span>Add 5% for wastage</span>
+          </label>
+        </div>
+
+        <div class="calc-results">
+          <div class="result result-main">
+            <small>Cement (50kg bags)</small>
+            <strong data-con-cement>0</strong>
+          </div>
+          <div class="result"><small>Concrete volume</small><strong data-con-vol>0</strong></div>
+          <div class="result"><small>Sharp sand</small><strong data-con-sand>0</strong></div>
+          <div class="result"><small>Granite</small><strong data-con-granite>0</strong></div>
+        </div>
+        <button class="btn btn-gold btn-block" type="button" data-con-add><svg><use href="#i-plus"/></svg>Add all to my quote</button>
+      </div>
+
+      <p class="calc-note">Estimates are for planning only. Always confirm final quantities with your engineer or builder.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section class="why section" id="why">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal><span>04</span> The BestChoice promise</p>
+        <h2 class="display" data-reveal>Why builders choose us.</h2>
+      </div>
+      <p class="section-head-side" data-reveal>We understand what your construction project demands: the right materials, a fair price, and supply that keeps work moving.</p>
+    </div>
+
+    <div class="bento">
+      <article class="bento-card bento-feature" data-reveal="clip">
+        <img src="assets/img/truck.jpg" alt="Delivery truck loaded with steel rods on a Lagos expressway at sunrise" loading="lazy" data-parallax="0.06">
+        <div class="bento-feature-copy">
+          <span class="bento-num">01</span>
+          <h3>Reliable supply</h3>
+          <p>We are committed to helping your project progress without unnecessary delays.</p>
+        </div>
+      </article>
+
+      <article class="bento-card spot" data-reveal style="--d:1">
+        <span class="bento-icon"><svg><use href="#i-shield"/></svg></span>
+        <span class="bento-num">02</span>
+        <h3>Quality materials</h3>
+        <p>Dependable materials for structural work and finishing, so you build with confidence.</p>
+      </article>
+
+      <article class="bento-card spot" data-reveal style="--d:2">
+        <span class="bento-icon"><svg><use href="#i-tag"/></svg></span>
+        <span class="bento-num">03</span>
+        <h3>Competitive prices</h3>
         <p>Value-driven pricing for individuals, contractors and bulk purchasers.</p>
+      </article>
+
+      <article class="bento-card spot bento-wide" data-reveal style="--d:1">
+        <span class="bento-icon"><svg><use href="#i-layers"/></svg></span>
+        <span class="bento-num">04</span>
+        <h3>One supplier, foundation to finishing</h3>
+        <ul class="bento-list">
+          <li>Iron rods</li><li>Quarter rods</li><li>Mesh wire</li><li>Binding wire</li>
+          <li>Cement</li><li>POP cement</li><li>Granite</li><li>Sand</li><li>Marine boards</li>
+        </ul>
+      </article>
+
+      <article class="bento-card bento-gold" data-reveal style="--d:2">
+        <span class="bento-num">05</span>
+        <h3>Talk to a real person</h3>
+        <p>No call centres. Call or WhatsApp and speak directly with the team.</p>
+        <a class="bento-phone" href="tel:+2348034277611"><svg><use href="#i-phone"/></svg>0803 427 7611</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process section section-dark" id="process">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal><span>05</span> How it works</p>
+        <h2 class="display" data-reveal>From enquiry to site in four steps.</h2>
       </div>
-      <div class="quality-item">
-        <div class="number">03</div>
-        <h3>Reliable Supply</h3>
-        <p>We are committed to helping your project progress without unnecessary delays.</p>
+      <p class="section-head-side" data-reveal>Ordering should be the easiest part of your build. Here is how it works with us.</p>
+    </div>
+
+    <ol class="steps" data-steps>
+      <li class="step" data-reveal style="--d:0">
+        <span class="step-num">01</span>
+        <h3>Tell us what you need</h3>
+        <p>Send your list on WhatsApp, give us a call, or build a quote right here on this page.</p>
+      </li>
+      <li class="step" data-reveal style="--d:1">
+        <span class="step-num">02</span>
+        <h3>Get your quotation</h3>
+        <p>We confirm availability and send a clear price for your exact quantities.</p>
+      </li>
+      <li class="step" data-reveal style="--d:2">
+        <span class="step-num">03</span>
+        <h3>Confirm your order</h3>
+        <p>Agree quantities, timing and delivery details that suit your site.</p>
+      </li>
+      <li class="step" data-reveal style="--d:3">
+        <span class="step-num">04</span>
+        <h3>Build with confidence</h3>
+        <p>We prepare your order and arrange delivery to your location, so work keeps moving.</p>
+      </li>
+      <span class="steps-line" aria-hidden="true"><span></span></span>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ WHO WE SUPPLY ============ -->
+<section class="sectors section" id="sectors">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal><span>06</span> Who we supply</p>
+        <h2 class="display" data-reveal>Built for every kind of builder.</h2>
+      </div>
+      <p class="section-head-side" data-reveal>From a single room extension to a full estate, we supply the same quality and the same care.</p>
+    </div>
+
+    <ul class="sector-list" data-sectors>
+      <li class="sector" data-img="assets/img/hands.jpg" data-reveal>
+        <span class="sector-num">01</span>
+        <h3>Homeowners &amp; self-builders</h3>
+        <p>Building or renovating your home? Get exactly what you need, without the runaround.</p>
+        <svg class="sector-arrow"><use href="#i-arrow"/></svg>
+      </li>
+      <li class="sector" data-img="assets/img/yard.jpg" data-reveal>
+        <span class="sector-num">02</span>
+        <h3>Contractors &amp; site engineers</h3>
+        <p>Dependable supply and fair pricing for jobs of every size.</p>
+        <svg class="sector-arrow"><use href="#i-arrow"/></svg>
+      </li>
+      <li class="sector" data-img="assets/img/skyline.jpg" data-reveal>
+        <span class="sector-num">03</span>
+        <h3>Developers &amp; commercial projects</h3>
+        <p>Volume supply for residential estates, commercial and industrial builds.</p>
+        <svg class="sector-arrow"><use href="#i-arrow"/></svg>
+      </li>
+      <li class="sector" data-img="assets/img/truck.jpg" data-reveal>
+        <span class="sector-num">04</span>
+        <h3>Bulk buyers &amp; resellers</h3>
+        <p>Competitive pricing on large orders, with quantities quoted clearly.</p>
+        <svg class="sector-arrow"><use href="#i-arrow"/></svg>
+      </li>
+    </ul>
+    <div class="sector-preview" aria-hidden="true"><img alt="" src="assets/img/hands.jpg"></div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner">
+  <div class="cta-media"><img src="assets/img/skyline.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
+  <div class="cta-shade" aria-hidden="true"></div>
+  <div class="container cta-inner">
+    <p class="eyebrow eyebrow-light" data-reveal>Your project deserves the best</p>
+    <h2 class="cta-title" data-reveal>From foundation to finishing, we've got your materials covered.</h2>
+    <div class="cta-actions" data-reveal>
+      <a class="btn btn-gold btn-lg magnetic" href="https://wa.me/2348034277611?text=Hello%20BestChoice%2C%20I%20would%20like%20a%20quotation." target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg>Get your quote today</a>
+      <a class="btn btn-ghost btn-lg" href="tel:+2348034277611"><svg><use href="#i-phone"/></svg>Call 0803 427 7611</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq section" id="faq">
+  <div class="container faq-grid">
+    <div class="faq-intro">
+      <p class="eyebrow" data-reveal><span>07</span> Questions</p>
+      <h2 class="display" data-reveal>Good to know.</h2>
+      <p data-reveal>Can't find your answer? Message us and we'll get back to you.</p>
+      <a class="btn btn-dark" href="https://wa.me/2348034277611" target="_blank" rel="noopener" data-reveal><svg><use href="#i-whatsapp"/></svg>Ask a question</a>
+    </div>
+
+    <div class="accordion" data-accordion>
+      <div class="acc-item" data-reveal>
+        <button class="acc-trigger" type="button" aria-expanded="true">How do I get a price?<span class="acc-icon" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Send us a WhatsApp message, call 0803 427 7611, or add items to your quote on this page and send the whole list in one tap. Prices move with the market, so we quote on current rates for your exact quantities.</p></div></div>
+      </div>
+      <div class="acc-item" data-reveal>
+        <button class="acc-trigger" type="button" aria-expanded="false">Do you sell to individuals or only to contractors?<span class="acc-icon" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Both. We supply individuals, contractors and bulk purchasers, whatever the size of the job.</p></div></div>
+      </div>
+      <div class="acc-item" data-reveal>
+        <button class="acc-trigger" type="button" aria-expanded="false">Can you handle bulk orders?<span class="acc-icon" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Yes. Bulk orders are welcome. Share your quantities and timeline and we will prepare a quotation for you.</p></div></div>
+      </div>
+      <div class="acc-item" data-reveal>
+        <button class="acc-trigger" type="button" aria-expanded="false">Do you deliver?<span class="acc-icon" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Tell us your delivery location when you request a quote, and we will confirm the delivery options and cost for your site.</p></div></div>
+      </div>
+      <div class="acc-item" data-reveal>
+        <button class="acc-trigger" type="button" aria-expanded="false">Where are you located?<span class="acc-icon" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>KLM 16, Lekki-Epe Expressway, Lagos, Nigeria. Use the map in the contact section below to get directions.</p></div></div>
+      </div>
+      <div class="acc-item" data-reveal>
+        <button class="acc-trigger" type="button" aria-expanded="false">How do I know how much material I need?<span class="acc-icon" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Use our <a href="#estimator">material estimator</a> for a quick planning figure, then confirm with your engineer or builder. We are happy to help you check your list.</p></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="banner">
+<!-- ============ CONTACT ============ -->
+<section class="contact section section-dark" id="contact">
   <div class="container">
-    <div class="eyebrow">YOUR PROJECT DESERVES THE BEST</div>
-    <h2>FROM FOUNDATION TO FINISHING, WE'VE GOT YOUR MATERIALS COVERED.</h2>
-    <p>Contact BestChoice Iron & Steel Company for enquiries and bulk orders.</p>
-    <a href="https://wa.me/2348034277611" class="btn btn-gold">GET YOUR QUOTE TODAY</a>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="section-heading">
-      <small>LET'S BUILD TOGETHER</small>
-      <h2>CONTACT BESTCHOICE</h2>
-      <p>Speak with us today about your building materials requirements.</p>
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal><span>08</span> Contact</p>
+        <h2 class="display" data-reveal>Let's build together.</h2>
+      </div>
+      <p class="section-head-side" data-reveal>Speak with us today about your building materials. Fill in the form and it opens WhatsApp with your enquiry ready to send.</p>
     </div>
 
     <div class="contact-grid">
-      <div class="contact-details">
-        <h3>GET IN TOUCH</h3>
-
-        <div class="contact-item">
-          <small>COMPANY</small>
-          <strong>BestChoice Iron & Steel Company</strong>
+      <div class="contact-info" data-reveal>
+        <div class="contact-row">
+          <span class="contact-icon"><svg><use href="#i-phone"/></svg></span>
+          <a class="contact-main" href="tel:+2348034277611"><small>Call us</small><strong>0803 427 7611</strong></a>
+          <button class="copy-btn" type="button" data-copy="08034277611" aria-label="Copy phone number"><svg><use href="#i-copy"/></svg></button>
+        </div>
+        <a class="contact-row" href="https://wa.me/2348034277611" target="_blank" rel="noopener">
+          <span class="contact-icon contact-icon-wa"><svg><use href="#i-whatsapp"/></svg></span>
+          <span><small>WhatsApp</small><strong>Chat with us now</strong></span>
+          <svg class="contact-go"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="contact-row" href="https://www.google.com/maps/search/?api=1&amp;query=KLM+16+Lekki+Epe+Expressway+Lagos+Nigeria" target="_blank" rel="noopener">
+          <span class="contact-icon"><svg><use href="#i-pin"/></svg></span>
+          <span><small>Visit us</small><strong>KLM 16, Lekki-Epe Expressway, Lagos</strong></span>
+          <svg class="contact-go"><use href="#i-arrow"/></svg>
+        </a>
+        <div class="contact-row contact-row-static">
+          <span class="contact-icon"><svg><use href="#i-user"/></svg></span>
+          <span><small>Chief Executive Officer</small><strong>Oladimeji Fatai</strong></span>
         </div>
 
-        <div class="contact-item">
-          <small>CHIEF EXECUTIVE OFFICER</small>
-          <strong>Oladimeji Fatai</strong>
+        <div class="map">
+          <iframe title="Map showing KLM 16, Lekki-Epe Expressway, Lagos" src="https://www.google.com/maps?q=KLM+16+Lekki-Epe+Expressway,+Lagos,+Nigeria&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
-
-        <div class="contact-item">
-          <small>PHONE NUMBER</small>
-          <strong>08034277611</strong>
-        </div>
-
-        <div class="contact-item">
-          <small>BUSINESS ADDRESS</small>
-          <strong>KLM 16, Lekki-Epe Expressway, Lagos, Nigeria</strong>
-        </div>
-
-        <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=KLM+16+Lekki+Epe+Expressway+Lagos+Nigeria">FIND OUR LOCATION</a>
       </div>
 
-      <form class="contact-form" id="quoteForm">
-        <input type="text" id="name" placeholder="Your full name" required>
-        <input type="tel" id="phone" placeholder="Your phone number" required>
-        <select id="product" required>
-          <option value="">Select a product</option>
-          <option>Iron Rods</option>
-          <option>Marine Boards</option>
-          <option>Cement / POP Cement</option>
-          <option>Quarter Rods</option>
-          <option>Mesh Wire</option>
-          <option>Binding Wire</option>
-          <option>Granite</option>
-          <option>Sand</option>
-          <option>Other Building Materials</option>
-        </select>
-        <textarea id="message" placeholder="Tell us what you need, including quantity and delivery location"></textarea>
-        <button type="submit" class="btn btn-gold">SEND ENQUIRY VIA WHATSAPP</button>
+      <form class="contact-form" id="enquiryForm" novalidate data-reveal style="--d:1">
+        <h3>Request a quotation</h3>
+        <div class="form-grid">
+          <label class="float">
+            <input type="text" name="name" placeholder=" " autocomplete="name" required>
+            <span>Full name</span>
+          </label>
+          <label class="float">
+            <input type="tel" name="phone" placeholder=" " autocomplete="tel" inputmode="tel" required>
+            <span>Phone number</span>
+          </label>
+          <label class="float float-select">
+            <select name="product" required>
+              <option value="" disabled selected hidden></option>
+              <option>Iron Rods</option>
+              <option>Cement &amp; POP Cement</option>
+              <option>Marine Boards</option>
+              <option>Quarter Rods</option>
+              <option>Mesh Wire</option>
+              <option>Binding Wire</option>
+              <option>Granite</option>
+              <option>Sharp Sand &amp; Building Sand</option>
+              <option>Several items / other materials</option>
+            </select>
+            <span>Product</span>
+          </label>
+          <label class="float">
+            <input type="text" name="quantity" placeholder=" ">
+            <span>Quantity (e.g. 100 bags)</span>
+          </label>
+          <label class="float float-full">
+            <input type="text" name="location" placeholder=" " autocomplete="street-address">
+            <span>Delivery location</span>
+          </label>
+          <label class="float float-full">
+            <textarea name="message" rows="4" placeholder=" "></textarea>
+            <span>Anything else we should know?</span>
+          </label>
+        </div>
+        <p class="form-error" role="alert" hidden></p>
+        <button class="btn btn-gold btn-lg btn-block magnetic" type="submit"><svg><use href="#i-whatsapp"/></svg>Send enquiry via WhatsApp</button>
+        <p class="form-note">Opens WhatsApp with your message ready. Nothing is sent until you tap send.</p>
       </form>
     </div>
   </div>
 </section>
+
 </main>
 
-<footer>
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
   <div class="container">
-    <p><strong>BESTCHOICE IRON & STEEL COMPANY</strong></p>
-    <p>Quality Materials. Strong Foundations. Better Buildings.</p>
-    <p style="margin-top:12px">© <span id="year"></span> BestChoice Iron & Steel Company. All Rights Reserved.</p>
+    <div class="footer-cta">
+      <h2>Ready to build?</h2>
+      <a href="tel:+2348034277611" class="footer-phone">0803 427 7611 <svg><use href="#i-arrow"/></svg></a>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark"><svg viewBox="0 0 48 48"><use href="#i-beam"/></svg></span>
+          <span class="brand-text"><strong>BESTCHOICE</strong><small>Iron &amp; Steel Company</small></span>
+        </a>
+        <p>Quality materials. Strong foundations. Better buildings.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Iron Rods</a></li>
+          <li><a href="#products">Cement &amp; POP Cement</a></li>
+          <li><a href="#products">Marine Boards</a></li>
+          <li><a href="#products">Granite &amp; Sand</a></li>
+          <li><a href="#products">Mesh &amp; Binding Wire</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#estimator">Material estimator</a></li>
+          <li><a href="#process">How it works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+2348034277611">0803 427 7611</a></li>
+          <li><a href="https://wa.me/2348034277611" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li>KLM 16, Lekki-Epe Expressway,<br>Lagos, Nigeria</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-word" aria-hidden="true">BESTCHOICE</div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span data-year></span> BestChoice Iron &amp; Steel Company. All rights reserved.</p>
+      <a href="#top" class="to-top">Back to top <svg><use href="#i-arrow-up"/></svg></a>
+    </div>
   </div>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/2348034277611" target="_blank" rel="noopener">WHATSAPP US</a>
+<!-- ============ QUOTE BUILDER ============ -->
+<button class="quote-pill" type="button" data-open-quote data-quote-pill aria-label="Review your quote">
+  <span class="quote-pill-icon"><svg><use href="#i-clipboard"/></svg></span>
+  <span class="quote-pill-text"><strong data-quote-count>0</strong> <span data-quote-word>items</span><span class="hide-sm"> in your quote</span></span>
+  <span class="quote-pill-go">Review <svg><use href="#i-arrow"/></svg></span>
+</button>
 
-<script>
-document.getElementById("year").textContent = new Date().getFullYear();
+<div class="drawer-scrim" data-close-quote hidden></div>
+<aside class="drawer" id="quoteDrawer" aria-label="Your quote" aria-hidden="true" tabindex="-1">
+  <div class="drawer-head">
+    <div>
+      <small>Quote builder</small>
+      <h3>Your quote</h3>
+    </div>
+    <button class="icon-btn" type="button" data-close-quote aria-label="Close quote"><svg><use href="#i-close"/></svg></button>
+  </div>
 
-document.getElementById("quoteForm").addEventListener("submit", function(e) {
-  e.preventDefault();
+  <div class="drawer-body">
+    <div class="drawer-empty" data-quote-empty>
+      <svg><use href="#i-clipboard"/></svg>
+      <p><strong>Your quote is empty.</strong><br>Add products or estimator results and send the full list in one message.</p>
+      <a href="#products" class="btn btn-dark btn-sm" data-close-quote>Browse products</a>
+    </div>
+    <ul class="quote-list" data-quote-list></ul>
+  </div>
 
-  const name = document.getElementById("name").value.trim();
-  const phone = document.getElementById("phone").value.trim();
-  const product = document.getElementById("product").value;
-  const message = document.getElementById("message").value.trim();
+  <form class="drawer-foot" data-quote-form>
+    <div class="drawer-fields">
+      <label class="float float-dark">
+        <input type="text" name="qname" placeholder=" " autocomplete="name">
+        <span>Your name</span>
+      </label>
+      <label class="float float-dark">
+        <input type="text" name="qlocation" placeholder=" ">
+        <span>Delivery location</span>
+      </label>
+    </div>
+    <button class="btn btn-gold btn-block btn-lg" type="submit"><svg><use href="#i-whatsapp"/></svg>Send quote on WhatsApp</button>
+    <button class="drawer-clear" type="button" data-quote-clear>Clear all</button>
+  </form>
+</aside>
 
-  const text = `Hello BestChoice Iron & Steel Company!
+<!-- ============ FLOATING WHATSAPP ============ -->
+<a class="wa-float" href="https://wa.me/2348034277611" target="_blank" rel="noopener" aria-label="Chat with BestChoice on WhatsApp">
+  <svg><use href="#i-whatsapp"/></svg>
+  <span class="wa-float-tip">Chat with us</span>
+</a>
 
-My name is ${name}.
-My phone number is ${phone}.
-Product required: ${product}.
-Additional details: ${message}
+<div class="toast-stack" aria-live="polite" aria-atomic="false"></div>
 
-Please send me a quotation. Thank you.`;
-
-  window.open(
-    "https://wa.me/2348034277611?text=" + encodeURIComponent(text),
-    "_blank"
-  );
-});
-</script>
-
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
